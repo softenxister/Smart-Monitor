@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Local credentials
+.env
+.streamlit/secrets.toml
+
+# Generated or machine-specific outputs
+*.log
